@@ -5,7 +5,7 @@ function addCalc() {
     if (val <= 0) return;
 
     const cooked = Math.round(val * 2.3);
-    const water = Math.round(val * 1.23);
+    const water = Math.round(val * 1.32);
 
     const row = document.createElement('tr');
     row.innerHTML = `
