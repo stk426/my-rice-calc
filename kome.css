@@ -1,0 +1,107 @@
+/* 基本設定 */
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    background-color: #fcfaf2;
+    margin: 0;
+    padding: 10px;
+    color: #333;
+}
+
+.wrapper {
+    width: 100%;
+    max-width: 600px; /* PCで見ても広がりすぎないように */
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+/* カードのデザイン */
+.card {
+    background: white;
+    padding: 20px;
+    border-radius: 16px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+    box-sizing: border-box;
+}
+
+h1, h3 {
+    margin: 0 0 15px 0;
+    color: #795548;
+    text-align: center;
+}
+
+/* 入力欄とボタン */
+input[type="number"] {
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    font-size: 16px; /* iPhoneでズームされないための最小サイズ */
+    width: 100%;
+    box-sizing: border-box;
+}
+
+button {
+    background: #795548;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+    white-space: nowrap;
+}
+
+/* テーブルのレスポンシブ対応 */
+.table-scroll {
+    overflow-x: auto; /* 狭い画面では横スクロールを許可 */
+    margin-top: 10px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 300px; /* 最低幅を確保 */
+}
+
+th, td {
+    padding: 10px 5px;
+    text-align: center;
+    border-bottom: 1px solid #eee;
+    font-size: 0.9rem;
+}
+
+/* 特殊計算のグリッド（スマホでは1列、広ければ並べることも可能） */
+.special-inputs {
+    display: grid;
+    gap: 12px;
+}
+
+.special-result, .reverse-result {
+    margin-top: 15px;
+    padding: 15px;
+    background: #f8f9fa;
+    border-radius: 12px;
+    text-align: center;
+    font-weight: bold;
+}
+
+/* 削除ボタン */
+.delete-btn {
+    background: #ffedea;
+    color: #d63031;
+    border-radius: 50%;
+    width: 30px;
+    height: 30px;
+    padding: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* 画面幅が400px以下の時の微調整 */
+@media (max-width: 400px) {
+    .card { padding: 15px; }
+    th, td { font-size: 0.8rem; }
+    h1 { font-size: 1.2rem; }
+}
